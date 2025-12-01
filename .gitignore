@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Results, plots, reports
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
